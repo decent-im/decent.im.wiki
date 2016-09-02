@@ -17,4 +17,9 @@ To leave the room, just use the Page Up (&#8670;) / Page Down (&#8671;) keys. Hi
 
 `/room leave`
 
+You can then remove the room from the chat roster using the command:
+
+`/room remove`
+
+
 
