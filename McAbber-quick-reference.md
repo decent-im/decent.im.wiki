@@ -1,4 +1,4 @@
-# # # Managing chats on the roster
+# Managing chats on the roster
 
 Action | Multi-Party | Individual 
 ------ | ----------- | ---------- 
