@@ -13,7 +13,7 @@ To tell McAbber to register a new chat channel through the IRC bridge, type the 
 
 `/room join #channel%irc.server.here@irc.decent.im`
 
-To leave the room, just use the Page Up (&#8670;) / Page Down (&#11133;) keys. Highlight the conference in the status panel, and type:
+To leave the room, just use the Page Up (&#8670;) / Page Down (&#8671;) keys. Highlight the conference in the status panel, and type:
 
 `/room leave`
 
