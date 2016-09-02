@@ -10,8 +10,11 @@ In Gajim, you must first be connected to the Decent.im server. You can either ri
 ### Joining and leaving IRC channels with McAbber
 
 To tell McAbber to register a new chat channel through the IRC bridge, type the following:
+
 `/room join #channel%irc.server.here@irc.decent.im`
+
 To leave the room, just use the PageUp / PageDown keys. Highlight the conference in the status panel, and type:
+
 `/room leave`
 
 
