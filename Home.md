@@ -2,3 +2,16 @@ Welcome to the decent.im wiki!
 
 Here are some quick notes / ready reference materials, to be organized later.
 
+## IRC <-> XMPP Bridge Operation
+
+In order to utilize the IRC <-> XMPP bridge, you must first /register/ your client. This is best done in Gajim.
+In Gajim, you must first be connected to the Decent.im server. You can either right-click on decent.im in the main window or click on the "Actions" menu. Next, choose "Discover Services," find the generic IRC bridge, and then enter in your IRC username ("handle") and password. The password field is optional; some IRC servers require one. 
+
+### Joining and leaving IRC channels with McAbber
+
+To tell McAbber to register a new chat channel through the IRC bridge, type the following:
+`/room join #channel%irc.server.here@irc.decent.im`
+To leave the room, just use the PageUp / PageDown keys. Highlight the conference in the status panel, and type:
+`/room leave`
+
+
