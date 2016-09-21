@@ -21,5 +21,8 @@ You can then remove the room from the chat roster using the command:
 
 `/room remove`
 
+### Weird characters
+To insert unusual characters into an IRC channel name, use double-backslash-hex notation. For example, the hex value for the character '/' is 2F. In order to join channel #TrueOS/Lobby on irc.gitter.im, in McAbber:
 
+`/room join #TrueOS\\2FLobby%irc.gitter.im@irc.decent.im` 
 
