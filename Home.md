@@ -4,7 +4,8 @@ Here are some quick notes / ready reference materials, to be organized later.
 
 ## IRC <-> XMPP Bridge Operation
 
-In order to utilize the IRC <-> XMPP bridge, you must first /register/ your client. This is best done in Gajim.
+In order to utilize the IRC <-> XMPP bridge, you must first _register_ your client. This is probably best done in Gajim, as McAbber does not support registration of clients as of version 1.0.2.
+
 In Gajim, you must first be connected to the Decent.im server. You can either right-click on decent.im in the main window or click on the "Actions" menu. Next, choose "Discover Services," find the generic IRC bridge, and then enter in your IRC username ("handle") and password. The password field is optional; some IRC servers require one. 
 
 ### Joining and leaving IRC channels...
