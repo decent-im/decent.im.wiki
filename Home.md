@@ -33,3 +33,6 @@ In Gajim, the notation is to use a single backslash character in the Room: field
 
 ### Making IRC connections "persistent"
 The purpose of this feature is to cause the chat server to maintain a persistent connection to the IRC server (so you don't miss your messages!) a la ZNC or IRCCloud.
+[[https://github.com/decent-im/decent.im/blob/master/wiki/images/persistence/1.png|Step 1]]
+[[https://github.com/decent-im/decent.im/blob/master/wiki/images/persistence/2.png|Step 2]]
+[[https://github.com/decent-im/decent.im/blob/master/wiki/images/persistence/3.png|Step 3]]
