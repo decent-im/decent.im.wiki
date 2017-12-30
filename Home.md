@@ -31,3 +31,5 @@ To insert unusual characters into an IRC channel name, use double-backslash-hex 
 In Gajim, the notation is to use a single backslash character in the Room: field.
 `#TrueOS\2FLobby%irc.gitter.im`
 
+### Making IRC connections "persistent"
+The purpose of this feature is to cause the chat server to maintain a persistent connection to the IRC server (so you don't miss your messages!) a la ZNC or IRCCloud.
