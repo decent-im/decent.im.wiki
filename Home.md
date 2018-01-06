@@ -8,10 +8,10 @@ In order to utilize the IRC <-> XMPP bridge, you must first _register_ your clie
 
 In Gajim, you must first be connected to the Decent.im server. You can either right-click on decent.im in the main window or click on the "Actions" menu. Next, choose "Discover Services," find the generic IRC bridge, and then enter in your IRC username ("handle") and password. The password field is optional; some IRC servers require one. 
 
-### Joining and leaving IRC channels...
+### Joining and leaving IRC servers and channels...
 #### with McAbber
 
-To tell McAbber to register a new chat channel through the IRC bridge, type the following:
+To tell McAbber to register a new chat channel through the IRC bridge, initiate the chat to the appropriate JID by typing the following:
 
 `/room join #channel%irc.server.here@irc.decent.im`
 
@@ -36,3 +36,14 @@ The purpose of this feature is to cause the chat server to maintain a persistent
 [[https://github.com/decent-im/decent.im/blob/master/wiki/images/persistence/1.png|Step 1]]
 [[https://github.com/decent-im/decent.im/blob/master/wiki/images/persistence/2.png|Step 2]]
 [[https://github.com/decent-im/decent.im/blob/master/wiki/images/persistence/3.png|Step 3]]
+
+### Configuring IRC server settings (e.g. server password)
+Some IRC servers require setting passwords before you are able to connect. A good example is ```irc.gitter.im`` shown below:
+[[https://github.com/decent-im/decent.im/blob/master/wiki/images/persistence/irc_server_password/irc.gitter.im.png|An IRC server that requires a password]]
+
+When you attempt to connect to the IRC server by adding the correct group chat JID to your roster (examples above), the IRC server will disconnect, but the JIDs (identifiers that correspond to different logical components of the IRC server connection) will remain on your chat roster.
+
+Observe the following screenshots for an illustration of how to provide the correct password to the IRC server:
+[[https://github.com/decent-im/decent.im/blob/master/wiki/images/irc_server_password/1.png|Step 1]]
+[[https://github.com/decent-im/decent.im/blob/master/wiki/images/irc_server_password/2.png|Step 2]]
+[[https://github.com/decent-im/decent.im/blob/master/wiki/images/irc_server_password/3.png|Step 3]]
