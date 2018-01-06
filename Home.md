@@ -2,6 +2,10 @@ Welcome to the decent.im wiki!
 
 Here are some quick notes / ready reference materials, to be organized later.
 
+# NOTE: Use Gajim master (1/6/2018)
+Many of the features described here are only available in the most recent Gajim. You can install a nightly snapshot of Gajim for Windows at https://gajim.org/downloads/snap/win/
+If the installer won't work for you, try opening the ```.exe``` file in 7zip and extracting to a directly manually.
+
 ## IRC <-> XMPP Bridge Operation
 
 In order to utilize the IRC <-> XMPP bridge, you must first _register_ your client. This is probably best done in Gajim, as McAbber does not support registration of clients as of version 1.0.2.
@@ -38,7 +42,7 @@ The purpose of this feature is to cause the chat server to maintain a persistent
 [[https://github.com/decent-im/decent.im/blob/master/wiki/images/persistence/3.png|Step 3]]
 
 ### Configuring IRC server settings (e.g. server password)
-Some IRC servers require setting passwords before you are able to connect. A good example is ```irc.gitter.im`` shown below:
+Some IRC servers require setting passwords before you are able to connect. A good example is ```irc.gitter.im``` shown below:
 
 [[https://github.com/decent-im/decent.im/blob/master/wiki/images/irc_server_password/irc.gitter.im.png|An IRC server that requires a password]]
 
